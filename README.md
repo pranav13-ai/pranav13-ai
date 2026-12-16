@@ -1,57 +1,44 @@
 # Hi, I'm Pranav Patil 👋
 
-### Data, Cloud & Platform Engineer — UT Dallas MS ITM '27  
+**Data, Cloud & Platform Engineer**  
+M.S. Information Technology & Management — University of Texas at Dallas ('27)  
 
-I build reliable data pipelines, cloud platforms, and developer tooling. My work spans Spark/Hadoop big-data processing, AWS serverless and ECS platforms, Terraform and CI/CD build systems.  
-Specialties: ETL/ELT pipelines, real-time streaming patterns, infrastructure as code, and production observability.  
-
-| | |
-|---|---|
-| 📍 Location | Dallas, TX (open to relocation) |
-| 🎓 Education | MS Information Technology & Management, UT Dallas — graduating May 2027 |
-| 💼 Focus | Data Engineering · Cloud · DevOps · SWE · Networking |
-| 🟢 Availability | Available May/June 2027 for full-time roles |
-| ✉️ Email | pranavrr.13@gmail.com |
-| 🌐 Portfolio | https://pranav13-ai.github.io/portfolio/ |
+🌐 Portfolio: https://pranav13-ai.github.io/portfolio/  
+💼 LinkedIn: https://www.linkedin.com/in/pranavpatil11  
+✉️ Email: pranavrr.13@gmail.com  
+📍 Dallas, TX · Open to relocation  
 
 ---
 
-## 🚀 Flagship Projects
+## One engineer, six lenses
 
-### 1. E-commerce Sales Analytics — *Data Analyst flagship*
-SQL analytics, RFM segmentation, and cohort retention analysis on synthetic e-commerce data.
-→ https://github.com/pranav13-ai/ecommerce-sales-analytics
+I build and ship production-style systems across **data engineering, cloud, DevOps, software engineering, networking, and analytics** — each flagship repo below is a working, tested pipeline or service, not a slide deck.
 
-### 2. Customer Service Event Stream Pipeline — *Data Engineer flagship*
-Real-time-style event pipeline with validation, PII masking, deduplication, and dead-letter handling.
-→ https://github.com/pranav13-ai/customer-service-event-stream-pipeline
+### 🗄️ Data Engineering — [Customer Service Event Stream Pipeline](https://github.com/pranav13-ai/customer-service-event-stream-pipeline)
+Real-time-style event ETL with schema validation, PII masking, deduplication, dead-letter handling, and data-quality gates. Python · streaming patterns · observability.
 
-### 3. AWS DevOps Deployment Pipeline — *DevOps flagship*
-Docker, GitHub Actions CI/CD, and Terraform for AWS ECS Fargate.
-→ https://github.com/pranav13-ai/aws-devops-deployment-pipeline
+### 📊 Data Analytics — [E-commerce Sales Analytics](https://github.com/pranav13-ai/ecommerce-sales-analytics)
+SQL-first analytics on synthetic e-commerce data: RFM segmentation, cohort retention, and KPI reporting with an executive summary.
 
-### 4. Telecom Network KPI Monitoring — *Networking & Telecom flagship*
-Telecom KPI pipeline with SLA breach detection and anomaly flags.
-→ https://github.com/pranav13-ai/telecom-network-kpi-monitoring
+### ☁️ Cloud & Serverless — [AI Practice Test Assistant](https://github.com/pranav13-ai/ai-practice-test-assistant)
+Serverless AI practice-test assistant on AWS API Gateway, Lambda, DynamoDB, and Bedrock (Claude) — infrastructure as code, least-privilege IAM.
 
-### 5. AI Practice Test Assistant — *Cloud flagship*
-Serverless AI practice-test assistant on AWS API Gateway, Lambda, DynamoDB, and Bedrock Claude.
-→ https://github.com/pranav13-ai/ai-practice-test-assistant
+### 🚀 DevOps / Platform — [AWS DevOps Deployment Pipeline](https://github.com/pranav13-ai/aws-devops-deployment-pipeline)
+Dockerised service deployed to AWS ECS Fargate via GitHub Actions CI/CD, with Terraform-managed infrastructure and a `/health` + `/metrics` smoke test.
 
-### 6. Task Management API — *SWE flagship*
-Tested RESTful task management API with FastAPI, PostgreSQL, and Docker.
-→ https://github.com/pranav13-ai/task-management-api
+### 🧑‍💻 Software Engineering — [Task Management API](https://github.com/pranav13-ai/task-management-api)
+Tested RESTful task-management API (FastAPI + PostgreSQL + Docker) with validation, pagination, and a full unit-test suite.
+
+### 📡 Networking & Telecom — [Telecom Network KPI Monitoring](https://github.com/pranav13-ai/telecom-network-kpi-monitoring)
+Telecom KPI monitoring pipeline with SLA breach detection and anomaly flags over generated network telemetry.
 
 ---
 
 ## 🛠 Core Stack
 
-**Data Engineering:** Python · SQL · Apache Spark · Apache Hadoop · Apache Impala · Apache Pig · Databricks · Snowflake · ETL/ELT · Streaming · Data Quality
-
-**Cloud & DevOps:** AWS (ECS Fargate, Lambda, API Gateway, DynamoDB, Bedrock, S3) · Docker · GitHub Actions · Terraform · CI/CD · Linux
-
-**Software & APIs:** FastAPI · PostgreSQL · REST APIs · Git/GitHub · Unit Testing
-
+**Data Engineering:** Python · SQL · Apache Spark · Apache Hadoop · Apache Impala · Apache Pig · Databricks · Snowflake · SQL Server  
+**Cloud & DevOps:** AWS (ECS Fargate, Lambda, API Gateway, DynamoDB, Bedrock, S3) · Docker · GitHub Actions · Terraform · CI/CD · Linux  
+**Software & APIs:** FastAPI · PostgreSQL · REST APIs · Git/GitHub · Unit Testing  
 **Networking:** Telecom KPI Monitoring · Network Automation Fundamentals
 
 ---
