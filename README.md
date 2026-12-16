@@ -1,36 +1,77 @@
 # Hi, I'm Pranav Patil 👋
 
-## Data, Cloud & Platform Engineer | MS ITM @ UT Dallas '27
+### Data, Cloud & Platform Engineer — UT Dallas MS ITM '27  
 
-I'm a Dallas-based engineer building reliable data pipelines, cloud platforms and developer tooling. Available May/June 2027 for full-time roles in Data Engineering, Cloud, DevOps, SWE and Networking.
+I build reliable data pipelines, cloud platforms, and developer tooling. My work spans Spark/Hadoop big-data processing, AWS serverless and ECS platforms, Terraform and CI/CD build systems.  
+Specialties: ETL/ELT pipelines, real-time streaming patterns, infrastructure as code, and production observability.  
 
-## Flagship projects
+| | |
+|---|---|
+| 📍 Location | Dallas, TX (open to relocation) |
+| 🎓 Education | MS Information Technology & Management, UT Dallas — graduating May 2027 |
+| 💼 Focus | Data Engineering · Cloud · DevOps · SWE · Networking |
+| 🟢 Availability | Available May/June 2027 for full-time roles |
+| ✉️ Email | pranavrr.13@gmail.com |
+| 🌐 Portfolio | https://pranav13-ai.github.io/portfolio/ |
 
-- **E-commerce sales analytics** — SQL, RFM segmentation and cohort retention: https://github.com/pranav13-ai/ecommerce-sales-analytics
-- **Customer service event stream pipeline** — real-time-style ETL with PII masking and dead-letter handling: https://github.com/pranav13-ai/customer-service-event-stream-pipeline
-- **AWS DevOps deployment pipeline** — Docker, GitHub Actions CI/CD and Terraform on ECS Fargate: https://github.com/pranav13-ai/aws-devops-deployment-pipeline
-- **Telecom network KPI monitoring** — SLA breach detection and anomaly flags: https://github.com/pranav13-ai/telecom-network-kpi-monitoring
+---
 
-## Core stack
+## 🚀 Flagship Projects
 
-- **Data:** Python, SQL, Apache Spark, Apache Hadoop, Apache Impala, Apache Pig, Databricks, Snowflake
-- **Cloud & DevOps:** AWS (ECS Fargate, Lambda, API Gateway, DynamoDB, Bedrock), Docker, GitHub Actions, Terraform
-- **Backend & APIs:** FastAPI, PostgreSQL, REST APIs
-- **Networking:** Telecom KPI monitoring, network automation fundamentals
+### 1. E-commerce Sales Analytics — *Data Analyst flagship*
+SQL analytics, RFM segmentation, and cohort retention analysis on synthetic e-commerce data.
+→ https://github.com/pranav13-ai/ecommerce-sales-analytics
 
-## Portfolio & contact
+### 2. Customer Service Event Stream Pipeline — *Data Engineer flagship*
+Real-time-style event pipeline with validation, PII masking, deduplication, and dead-letter handling.
+→ https://github.com/pranav13-ai/customer-service-event-stream-pipeline
+
+### 3. AWS DevOps Deployment Pipeline — *DevOps flagship*
+Docker, GitHub Actions CI/CD, and Terraform for AWS ECS Fargate.
+→ https://github.com/pranav13-ai/aws-devops-deployment-pipeline
+
+### 4. Telecom Network KPI Monitoring — *Networking & Telecom flagship*
+Telecom KPI pipeline with SLA breach detection and anomaly flags.
+→ https://github.com/pranav13-ai/telecom-network-kpi-monitoring
+
+### 5. AI Practice Test Assistant — *Cloud flagship*
+Serverless AI practice-test assistant on AWS API Gateway, Lambda, DynamoDB, and Bedrock Claude.
+→ https://github.com/pranav13-ai/ai-practice-test-assistant
+
+### 6. Task Management API — *SWE flagship*
+Tested RESTful task management API with FastAPI, PostgreSQL, and Docker.
+→ https://github.com/pranav13-ai/task-management-api
+
+---
+
+## 🛠 Core Stack
+
+**Data Engineering:** Python · SQL · Apache Spark · Apache Hadoop · Apache Impala · Apache Pig · Databricks · Snowflake · ETL/ELT · Streaming · Data Quality
+
+**Cloud & DevOps:** AWS (ECS Fargate, Lambda, API Gateway, DynamoDB, Bedrock, S3) · Docker · GitHub Actions · Terraform · CI/CD · Linux
+
+**Software & APIs:** FastAPI · PostgreSQL · REST APIs · Git/GitHub · Unit Testing
+
+**Networking:** Telecom KPI Monitoring · Network Automation Fundamentals
+
+---
+
+## 🏅 Certifications
+
+Certifications include:  
+CompTIA Network+.  
+AWS Certified Cloud Practitioner and Google IT Support Professional Certificate are in progress.
+
+---
+
+## 📫 Let's Connect
 
 - 🌐 Portfolio: https://pranav13-ai.github.io/portfolio/
 - 💼 LinkedIn: https://www.linkedin.com/in/pranavpatil11
-- 📍 Dallas, TX — open to relocation
-
-## Certifications
-
-- AWS Certified Cloud Practitioner
-- Google IT Support Professional Certificate
-- CompTIA Network+
+- ✉️ Email: pranavrr.13@gmail.com
 
 ---
+
 ![Pranav's GitHub stats](https://github-readme-stats.vercel.app/api?username=pranav13-ai&show_icons=true&theme=tokyonight)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranav13-ai&layout=compact&theme=tokyonight)
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=pranav13-ai&theme=tokyonight)
